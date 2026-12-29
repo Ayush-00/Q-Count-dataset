@@ -6,6 +6,11 @@ This folder holds the annotations, question-answer pairs and the script that bui
 
 **Model code:** [ETCounts](https://github.com/Ayush-00/ETCounts-model), the inference code for the accompanying paper.
 
+<p align="center">
+  <img src="assets/teaser.png" alt="A long video with several actions; only the pushups are counted, giving 6 + 3 + 5 + 2 = 16" width="100%">
+</p>
+<p align="center"><em>An example of the task: count only the queried action across a long video that mixes several activities.</em></p>
+
 ## Statistics
 
 | | train | test |
@@ -24,6 +29,7 @@ Classes: `battlerope`, `benchpressing`, `frontraise`, `jumpjacks`, `pommelhorse`
 
 ```
 Q-Count-data/
+├── assets/               # figures for this README
 ├── annotations/          # train.json, test.json: the definition of each video
 ├── qa/                   # question-answer pairs (JSONL)
 ├── repcount/             # train.csv, test.csv: RepCount labels for the source clips
