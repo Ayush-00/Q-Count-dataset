@@ -4,6 +4,8 @@ Q-Count is a video dataset for class-conditional repetitive action counting. Eac
 
 This folder holds the annotations, question-answer pairs and the script that builds the videos. It contains no video files.
 
+**Model code:** [ETCounts](https://github.com/Ayush-00/ETCounts-model), the inference code for the accompanying paper.
+
 ## Statistics
 
 | | train | test |
